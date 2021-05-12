@@ -1,5 +1,5 @@
 # Welcome to the FlowingAgony wiki! Here is FAQ:
-## How can I check effect of certain enchantment effect?
+## How can I check effect of certain enchantment?
 You can check effect of certain enchantment by 2 ways!
 1. Use **Enchantment Description** Mod. And you can see effect of certain enchantment when holding certain enchanted book!
 2. Find it in [THIS PAGE](https://github.com/MarbleGateKeeper/FlowingAgony/wiki/Enchantments) of Wiki
