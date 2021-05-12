@@ -329,6 +329,7 @@ Notice: Treasure Enchantment
 Summary: When you use a tool without the enchantment "Silk Touch" to destroy watermalons, all nearby monsters will receive damage that equals 2 to 3 times the damage the tool can deal. Doubles the effect during night.
 
 ## Category: Made of Suffering
+Suffer to kill the suffering.
 
 ### Drowning Phobia
 Applicable to: Halmet
@@ -371,19 +372,20 @@ Summary: Grants you 1 point of the capability "Abnormal Joy" once you take 1 poi
 
 ### Capability: Abnormal Joy 
 Max Capability Point: 100
-Summary: Consumes 1 capability point to deal 2 points of damage on attack. The maximum capability point you can consume per attack is 5. Consuming 5 capability points brings 5 more points of damage. All damage dealt by capability ignores armor. Capability points won't disappear on death.
+Summary: Consumes 1 capability point to deal 2 points of damage on attack. The maximum number of capability point you can consume per attack is 5. Consuming 5 capability points brings 5 more points of damage. All damage dealt by capability ignores armor. Capability points won't disappear after death.
 
 ## Category: Flame of Envy
+Delusion of jealousy.
 
 ### Envious Kind
 Applicable to: Chestplate
 Max Level: Ⅰ
 Weight: Very Rare (1)
-Summary: Grants you the buff "Encious Being" for 10 seconds when you attack if target's health point is higher than yours. Level of buff granted and difference of health points between you and target are positive related.
+Summary: Grants you the buff "Envious Being" for 10 seconds when you attack a target who has more hearts than your. Level of the buff granted is decided by the difference of health points between yours and the target's. Low-level buff would be replaced by high-level one.
 
 ### Buff: Envious Being
 Max Level: Ⅹ
-Summary: Increases attack damage by 4 points. Grants you extra 1 point attack damage for each extra buff level.
+Summary:  Increases attack damage by 4 points. Grants you extra 1 point attack damage for every buff level.
 
 ### Eyesore
 Applicable to: Crossbow
@@ -391,23 +393,23 @@ Max Level: Ⅰ
 Weight: Very Rare (1)
 Incompatible: Thron in Flesh
 Notice: Treasure Enchantment
-Summary: Generates explosive on arrow and detonates it in 3 seoncds after hitting a target. The explosion blinds target for 30 seconds (only if target survives).
+Summary: Generates an explosion on the arrow in 3 seconds after hitting the target. Causes "Blindness" to the target if still alive.
 
 ### Thorn in Flesh
 Applicable to: Crossbow
 Max Level: Ⅰ
 Weight: Very Rare (1)
 Incompatible: Eyesore
-Summary: The victim's movement speed will be decreased by 50% for 9 seconds and also victim will stop moving for every 2.5 seconds due to tremedous pain. 
+Summary: The victim's movement speed will be decreased by 50% for 9 seconds and the victim will stop moving for every 2.5 seconds due to tremedous pain.  
 
 ### Covert Knife
 Applicable to: Bow
 Max Level: Ⅰ
 Weight: Rare (2)
-Summary: Enderman cannot evade arrow fired from a enchanted bow.
+Summary: Enderman cannot evade arrow fired from bow with this enchantment.
 
 ### Source of Envy
 Applicable to: Chestplate
 Max Level: Ⅰ
 Weight: Very Rare (1)
-Summary: Makes creature who attacked you a target of its own kind.
+Summary: Makes creature who attacked you an attacking target of its own kind.
