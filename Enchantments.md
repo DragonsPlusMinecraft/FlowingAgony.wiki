@@ -319,7 +319,7 @@ Applicable to: Sword
 Max Level: Ⅲ
 Weight: Rare (2)
 Incompatible: Paper Brain, Sharpness, Smite, Bane of Arthropods
-Summary: Reduces the attack damage of sword to 10% by default. Makes all the attacked mobs not able to follow almost any target within 3/5/7s. Gives them at the same time damage of 1 point by a probability of 30%/40%/50% every 0.25 second during this period. This damage ignores any armor.
+Summary: Reduces the attack damage of sword to 10% by default. Makes all the attacked mobs not able to follow almost any target within 3/5/7s. Gives them at the same time lightning strike and also lightning damage of 2 points by a probability of 9%/16%/23% every 0.25 second during this period. This damage ignores any armor.
 
 ### Cutting Watermelon Dream
 Applicable to: Tools
