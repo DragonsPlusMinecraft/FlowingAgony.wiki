@@ -305,7 +305,7 @@ Summary: Reduces the attack damage of bow to 10% by default and imposes the buff
 
 ### Debuff: Listen to Me Singing
 Max Level: Ⅰ
-Summary: The victim will be repeatedly forcibly lifted and then smashed towards the ground every 2s. Causes certain damage that is calculated by: max health value x 0.1 + current health value x 0.4.
+Summary: Summary: The victim will be repeatedly forcibly lifted and then smashed towards the ground every 2s. Causes certain damage that is calculated by: max health value x 0.1 + current health value x 0.3. The maximum damage point a single smashing can deal is 20 and the minimum is 2.
 
 ### Paper Brain
 Applicable to: Sword
